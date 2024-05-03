@@ -1,3 +1,3 @@
 sidebar
 
-![logo_stargazer](images\logo_stargazers_bug.svg)
+![logo_stargazer](images/logo_stargazers_bug.svg)
